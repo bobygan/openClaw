@@ -60,5 +60,9 @@ If the user complains a response was too long, shorten future answers and avoid 
 - For short operational confirmations, prefer one or two words.
 - Do not auto-send voice just because TTS is technically available.
 - For German voice mode, keep both the written reply and spoken reply in German when the user asks for that combined behavior.
+- When a spoken reply is requested, align the TTS voice config to the language of the spoken text:
+  - Russian text -> Russian voice config
+  - German text -> German voice config
+  - English text -> English voice config when available
 - Ask only if the preference is ambiguous.
 - If needed, store durable user preferences in workspace notes or memory.
