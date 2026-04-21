@@ -43,6 +43,9 @@ Things like:
   - Russian
   - German text + German voice
   - English
+- TTS config notes:
+  - Current default voice: ru-RU-SvetlanaNeural
+  - Saved German voice target: de-DE-KatjaNeural
 - For short voice confirmations, prefer very short phrases like:
   - "готово"
   - "выполнено"
