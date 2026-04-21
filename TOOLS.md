@@ -46,6 +46,7 @@ Things like:
 - TTS config notes:
   - Current default voice: ru-RU-SvetlanaNeural
   - Saved German voice target: de-DE-KatjaNeural
+  - Saved English voice target: en-US-MichelleNeural
   - Language switching rule for spoken replies:
     - Russian text -> Russian voice
     - German text -> German voice
