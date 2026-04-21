@@ -39,9 +39,9 @@ Things like:
 - Available on request:
   - short-voice-on-request
   - full-voice-on-request
-- Supported requested voice languages:
+- Supported requested voice/language modes:
   - Russian
-  - German
+  - German text + German voice
   - English
 - For short voice confirmations, prefer very short phrases like:
   - "готово"

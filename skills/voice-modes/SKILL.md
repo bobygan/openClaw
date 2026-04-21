@@ -33,7 +33,7 @@ Supported preference labels to track in workspace notes or memory:
 
 Examples:
 - "ответь голосом" → use current preferred voice language
-- "ответь голосом на немецком" → reply in German
+- "ответь голосом на немецком" → reply in German text with a German voice
 - "answer by voice in English" → reply in English
 
 ## Trigger phrases
@@ -45,6 +45,7 @@ Treat requests like these as mode switches:
 - "отвечай полностью голосом"
 - "голосовые сообщения на немецком"
 - "голосовые на английском"
+- "немецкий текст + немецкий voice"
 
 ## Working rule
 
@@ -58,5 +59,6 @@ If the user complains a response was too long, shorten future answers and avoid 
 
 - For short operational confirmations, prefer one or two words.
 - Do not auto-send voice just because TTS is technically available.
+- For German voice mode, keep both the written reply and spoken reply in German when the user asks for that combined behavior.
 - Ask only if the preference is ambiguous.
 - If needed, store durable user preferences in workspace notes or memory.
